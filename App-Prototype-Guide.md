@@ -1,4 +1,4 @@
-# 🧪 App Demo Guide
+# 🧪 App Prototype Guide
 
 Welcome! Here's how you can try out our app on Android and iOS.
 
